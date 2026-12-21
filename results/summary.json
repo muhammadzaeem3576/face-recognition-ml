@@ -1,0 +1,208 @@
+{
+  "olivetti": {
+    "dataset": "Olivetti Faces",
+    "images": 400,
+    "people": 40,
+    "image_shape": [
+      64,
+      64
+    ],
+    "split": {
+      "train": 280,
+      "validation": 60,
+      "test": 60
+    },
+    "pca_components": 100,
+    "pca_explained_variance_percent": 94.71446990966797,
+    "best_model_by_validation": "Logistic Regression",
+    "best_model_test_metrics": {
+      "accuracy": 0.9833333333333333,
+      "precision_macro": 0.9916666666666666,
+      "recall_macro": 0.9875,
+      "f1_macro": 0.9866666666666667,
+      "errors": 1
+    },
+    "most_confused_pairs": [
+      {
+        "actual": 36,
+        "predicted": 21,
+        "count": 1
+      }
+    ],
+    "results": [
+      {
+        "model": "SVM",
+        "best_params": "{\"C\": \"100\", \"gamma\": \"0.001\", \"kernel\": \"rbf\"}",
+        "cv_accuracy": 0.9,
+        "train_accuracy": 1.0,
+        "validation_accuracy": 0.95,
+        "validation_f1_macro": 0.9533333333333331,
+        "test_accuracy": 1.0,
+        "test_precision_macro": 1.0,
+        "test_recall_macro": 1.0,
+        "test_f1_macro": 1.0,
+        "test_errors": 0,
+        "training_seconds": 2.22
+      },
+      {
+        "model": "ANN (MLP)",
+        "best_params": "{\"alpha\": \"0.0001\", \"hidden_layer_sizes\": \"(150,)\", \"learning_rate_init\": \"0.001\"}",
+        "cv_accuracy": 0.8214285714285715,
+        "train_accuracy": 1.0,
+        "validation_accuracy": 0.9166666666666666,
+        "validation_f1_macro": 0.9225,
+        "test_accuracy": 1.0,
+        "test_precision_macro": 1.0,
+        "test_recall_macro": 1.0,
+        "test_f1_macro": 1.0,
+        "test_errors": 0,
+        "training_seconds": 12.89
+      },
+      {
+        "model": "Logistic Regression",
+        "best_params": "{\"C\": \"10\"}",
+        "cv_accuracy": 0.9178571428571429,
+        "train_accuracy": 1.0,
+        "validation_accuracy": 0.95,
+        "validation_f1_macro": 0.9533333333333331,
+        "test_accuracy": 0.9833333333333333,
+        "test_precision_macro": 0.9916666666666666,
+        "test_recall_macro": 0.9875,
+        "test_f1_macro": 0.9866666666666667,
+        "test_errors": 1,
+        "training_seconds": 1.96
+      },
+      {
+        "model": "KNN",
+        "best_params": "{\"n_neighbors\": \"1\", \"weights\": \"uniform\"}",
+        "cv_accuracy": 0.7892857142857143,
+        "train_accuracy": 1.0,
+        "validation_accuracy": 0.8,
+        "validation_f1_macro": 0.7758333333333333,
+        "test_accuracy": 0.9666666666666667,
+        "test_precision_macro": 0.95,
+        "test_recall_macro": 0.9625,
+        "test_f1_macro": 0.95,
+        "test_errors": 2,
+        "training_seconds": 5.79
+      },
+      {
+        "model": "Random Forest",
+        "best_params": "{\"max_depth\": \"20\", \"min_samples_leaf\": \"1\"}",
+        "cv_accuracy": 0.9285714285714286,
+        "train_accuracy": 1.0,
+        "validation_accuracy": 0.9166666666666666,
+        "validation_f1_macro": 0.9199999999999999,
+        "test_accuracy": 0.95,
+        "test_precision_macro": 0.9416666666666667,
+        "test_recall_macro": 0.95,
+        "test_f1_macro": 0.9366666666666668,
+        "test_errors": 3,
+        "training_seconds": 29.89
+      },
+      {
+        "model": "Naive Bayes",
+        "best_params": "{\"var_smoothing\": \"1e-09\"}",
+        "cv_accuracy": 0.675,
+        "train_accuracy": 1.0,
+        "validation_accuracy": 0.9333333333333333,
+        "validation_f1_macro": 0.9333333333333332,
+        "test_accuracy": 0.9166666666666666,
+        "test_precision_macro": 0.8958333333333333,
+        "test_recall_macro": 0.9125,
+        "test_f1_macro": 0.8875,
+        "test_errors": 5,
+        "training_seconds": 1.22
+      },
+      {
+        "model": "Decision Tree",
+        "best_params": "{\"criterion\": \"entropy\", \"max_depth\": \"10\", \"min_samples_leaf\": \"1\"}",
+        "cv_accuracy": 0.44642857142857145,
+        "train_accuracy": 1.0,
+        "validation_accuracy": 0.5666666666666667,
+        "validation_f1_macro": 0.5117857142857142,
+        "test_accuracy": 0.5166666666666667,
+        "test_precision_macro": 0.4583333333333333,
+        "test_recall_macro": 0.5125,
+        "test_f1_macro": 0.45666666666666667,
+        "test_errors": 29,
+        "training_seconds": 4.23
+      }
+    ]
+  },
+  "lfw": {
+    "status": "completed",
+    "dataset": "Labeled Faces in the Wild (LFW)",
+    "people_with_at_least_20_images": 62,
+    "images_used": 3023,
+    "image_shape": [
+      62,
+      47
+    ],
+    "split": {
+      "train": 2267,
+      "test": 756
+    },
+    "pca_components": 100,
+    "pca_explained_variance_percent": 89.87328338623047,
+    "best_model": "SVM",
+    "results": [
+      {
+        "model": "SVM",
+        "accuracy": 0.5992063492063492,
+        "precision_macro": 0.7822363216002028,
+        "recall_macro": 0.4290529452147103,
+        "f1_macro": 0.5170017199287088,
+        "errors": 303
+      },
+      {
+        "model": "ANN (MLP)",
+        "accuracy": 0.6005291005291006,
+        "precision_macro": 0.5270010606518759,
+        "recall_macro": 0.4779213350146561,
+        "f1_macro": 0.4849187025188733,
+        "errors": 302
+      },
+      {
+        "model": "Logistic Regression",
+        "accuracy": 0.5542328042328042,
+        "precision_macro": 0.5208887943756999,
+        "recall_macro": 0.44248883928929106,
+        "f1_macro": 0.45565188258578326,
+        "errors": 337
+      },
+      {
+        "model": "Naive Bayes",
+        "accuracy": 0.5238095238095238,
+        "precision_macro": 0.5463980109076771,
+        "recall_macro": 0.41556915656941557,
+        "f1_macro": 0.4441945145750358,
+        "errors": 360
+      },
+      {
+        "model": "KNN",
+        "accuracy": 0.45105820105820105,
+        "precision_macro": 0.46970073475291263,
+        "recall_macro": 0.31856366663422575,
+        "f1_macro": 0.34976227971643137,
+        "errors": 415
+      },
+      {
+        "model": "Random Forest",
+        "accuracy": 0.32142857142857145,
+        "precision_macro": 0.2958343575876762,
+        "recall_macro": 0.1104478897599959,
+        "f1_macro": 0.13316470601759425,
+        "errors": 513
+      },
+      {
+        "model": "Decision Tree",
+        "accuracy": 0.15211640211640212,
+        "precision_macro": 0.1132421253793388,
+        "recall_macro": 0.09314963607645835,
+        "f1_macro": 0.09783083563162391,
+        "errors": 641
+      }
+    ]
+  }
+}

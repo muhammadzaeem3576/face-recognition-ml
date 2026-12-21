@@ -1,0 +1,48 @@
+Best model selected by validation macro F1: Logistic Regression
+
+              precision    recall  f1-score   support
+
+    Person 1       1.00      1.00      1.00         1
+    Person 2       1.00      1.00      1.00         2
+    Person 3       1.00      1.00      1.00         2
+    Person 4       1.00      1.00      1.00         2
+    Person 5       1.00      1.00      1.00         1
+    Person 6       1.00      1.00      1.00         2
+    Person 7       1.00      1.00      1.00         1
+    Person 8       1.00      1.00      1.00         2
+    Person 9       1.00      1.00      1.00         1
+   Person 10       1.00      1.00      1.00         1
+   Person 11       1.00      1.00      1.00         2
+   Person 12       1.00      1.00      1.00         2
+   Person 13       1.00      1.00      1.00         1
+   Person 14       1.00      1.00      1.00         1
+   Person 15       1.00      1.00      1.00         2
+   Person 16       1.00      1.00      1.00         1
+   Person 17       1.00      1.00      1.00         1
+   Person 18       1.00      1.00      1.00         1
+   Person 19       1.00      1.00      1.00         2
+   Person 20       1.00      1.00      1.00         1
+   Person 21       0.67      1.00      0.80         2
+   Person 22       1.00      1.00      1.00         2
+   Person 23       1.00      1.00      1.00         2
+   Person 24       1.00      1.00      1.00         2
+   Person 25       1.00      1.00      1.00         1
+   Person 26       1.00      1.00      1.00         1
+   Person 27       1.00      1.00      1.00         1
+   Person 28       1.00      1.00      1.00         1
+   Person 29       1.00      1.00      1.00         2
+   Person 30       1.00      1.00      1.00         2
+   Person 31       1.00      1.00      1.00         2
+   Person 32       1.00      1.00      1.00         1
+   Person 33       1.00      1.00      1.00         2
+   Person 34       1.00      1.00      1.00         1
+   Person 35       1.00      1.00      1.00         1
+   Person 36       1.00      0.50      0.67         2
+   Person 37       1.00      1.00      1.00         2
+   Person 38       1.00      1.00      1.00         1
+   Person 39       1.00      1.00      1.00         2
+   Person 40       1.00      1.00      1.00         1
+
+    accuracy                           0.98        60
+   macro avg       0.99      0.99      0.99        60
+weighted avg       0.99      0.98      0.98        60
